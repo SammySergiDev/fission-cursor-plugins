@@ -1,0 +1,30 @@
+{
+  "name": "fission",
+  "version": "0.3.2",
+  "description": "Read Fission desktop analytics for Electron, Tauri and Overwolf apps. Compare release adoption, crash-free sessions and retention through a read-only OAuth connection.",
+  "author": {
+    "name": "A.C.N. 699 749 570 PTY LTD",
+    "email": "support@fission.gg"
+  },
+  "homepage": "https://fission.gg",
+  "repository": "https://github.com/SammySergiDev/fission-integrations",
+  "license": "MIT",
+  "keywords": [
+    "desktop analytics",
+    "fission",
+    "mcp",
+    "electron",
+    "tauri",
+    "overwolf",
+    "releases",
+    "analytics"
+  ],
+  "displayName": "Fission",
+  "category": "developer-tools",
+  "logo": "assets/fission.png",
+  "mcpServers": "./mcp.json",
+  "tags": [
+    "analytics",
+    "developer-tools"
+  ]
+}
